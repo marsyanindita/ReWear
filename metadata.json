@@ -1,0 +1,6 @@
+{
+  "name": "ReWear",
+  "description": "Give Your Clothes a Second Life — Marketplace fashion dan barang pakai preloved dengan analisis kondisi barang dan rekomendasi harga berbasis AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
